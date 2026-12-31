@@ -8258,6 +8258,14 @@
     "featured": false
   },
   {
+    "name": "DailyFate",
+    "url": "https://dahdaw213.github.io/dailyfate-site/app/",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Free bilingual mindfulness and 2027 intention reflection web app with 3-card tarot draws, 2-minute atomic habits, and offline local-first browser privacy without signup.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
