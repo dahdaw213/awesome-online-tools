@@ -9001,5 +9001,13 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+  {
+    "name": "KnownPet Pet Calorie & Feeding Calculator",
+    "url": "https://knownpet.com/tools/pet-calorie-feeding-calculator",
+    "category": "Pets / Animal Care",
+    "pricing": "Free",
+    "description": "Calculate daily RER/MER calories and exact feeding cups for dogs and cats using published veterinary formulas and verified US pet food labels.",
+    "featured": false
   }
 ]
